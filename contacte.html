@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacte | Natural Dog Food</title>
+    <meta name="description" content="Contacta amb Natural Dog Food per resoldre dubtes sobre els nostres menús BARF, productes i comandes.">
     <link rel="stylesheet" href="css/estils.css">
 </head>
 
-    <body>
+<body>
     <header class="capçalera">
         <a href="index.html" class="logo">🌿 Natural Dog Food</a>
         <nav>
@@ -32,7 +33,7 @@
                 <ul class="dades">
                    <li>Barcelona, Catalunya</li>
                    <li>hola@naturaldogfood.cat</li>
-                   <li>600 000 000</li>
+                   <li>93 123 45 67</li>
                    <li>Dll - Dv: 9:00 - 18:00</li>
                 </ul>
             </div>
@@ -48,12 +49,14 @@
                 <input type="tel" id="telefon" name="telefon" placeholder="600 000 000">
 
                 <label for="tema">Motiu</label>
-                <select id="tema" name="tema">
-                    <option value="informacio">Vull més informació</option>
-                    <option value="comanda">Vull fer una comanda</option>
-                    <option value="pack">Pack degustació</option>
-                    <option value="altres">Altres</option>
+                <select id="tema" name="tema" required>
+                <option value="" selected disabled>Selecciona un motiu</option>
+                <option value="informacio">Vull més informació</option>
+                <option value="comanda">Vull fer una comanda</option>
+                <option value="pack">Pack degustació</option>
+                <option value="altres">Altres</option>
                 </select>
+                
 
                  <label for="missatge">Missatge</label>
                 <textarea id="missatge" name="missatge" rows="5" placeholder="Escriu aquí el teu missatge" required></textarea>
@@ -66,7 +69,7 @@
                     </label>
                 </div>
 
-                <button type="button" class="boton">Enviar missatge</button>
+                <button type="submit" class="boton">Enviar missatge</button>
             </form>
         </section>
     </main>

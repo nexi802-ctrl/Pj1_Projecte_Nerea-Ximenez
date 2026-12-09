@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Catàleg BARF | Natural Dog Food</title>
-    <meta name="description" content="Descobreix el catàleg de menús BARF per a gossos: vedella, pollastre, xai i peix amb ingredients frescos.">
-    <link rel="canonical" href="https://elteudomini.cat/cataleg.html">
+    <meta name="description" content="Descobreix el catàleg de menús BARF per a gossos: vedella, pollastre, carbassa i peix amb ingredients frescos.">
+    <link rel="canonical" href="https://nexi802-ctrl.github.io/Pj1_Projecte_Nerea-Ximenez/productes.html">
     <link rel="stylesheet" href="css/estils.css">
 </head>
 
-    <body>
+<body>
      <header class="capçalera">
         <a href="index.html" class="logo">🌿 Natural Dog Food</a>
         <nav>
@@ -23,11 +23,12 @@
         </nav>
     </header>
 
-    <main>
-        <h1 class="titol-pagina">Catàleg BARF</h1>
-        <p class="intro-pagina">Receptes fresques i equilibrades, preparades amb ingredients naturals.</p>
+        <main>
+            <h1 class="titol-pagina">Catàleg BARF</h1>
+            <p class="intro-pagina">Receptes fresques i equilibrades, preparades amb ingredients naturals.</p>
 
         <section class="cataleg">
+            <h2 class="visually-hidden">El nostre catàleg de productes</h2>
             <article class="fitxa">
                 <img src="images/ternera.png" alt="BARF de vedella" loading="lazy">
                 <div class="fitxa-text">
@@ -65,14 +66,14 @@
             </article>
 
             <article class="fitxa">
-                <img src="images/ternera y calabaza.png" alt="BARF de xai" loading="lazy">
+                <img src="images/ternera-y-calabaza.png.png" alt="BARF de vedella i carbassa" loading="lazy">
                 <div class="fitxa-text">
                     <span class="etiqueta">Estómacs sensibles</span>
-                    <h2>BARF de xai</h2>
-                    <p>Xai i carbassó fresc, ideal per a estómacs sensibles.</p>
+                   <h2>BARF de vedella i carbassa</h2>
+                   <p>Vedella i carbassa fresques, ideals per a una alimentació natural.</p>
                     <ul class="ingredients">
-                        <li>Xai</li>
-                        <li>Carbassó</li>
+                    <li>Vedella</li>
+                    <li>Carbassa</li>
                     </ul>
                     <div class="fitxa-peu">
                         <span class="preu">14,90 €</span>
@@ -111,40 +112,60 @@
         <p class="copyright">© 2026 Natural Dog Food · <a href="privadesa.html">Política de privacitat</a></p>
     </footer>
 
-    <script type="application/ld+json">
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Product",
-          "name": "BARF de vedella",
-          "description": "Vedella, vísceres i verdures fresques.",
-          "image": "https://elteudomini.cat/images/ternera.png",
-          "offers": { "@type": "Offer", "price": "12.90", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
-        },
-        {
-          "@type": "Product",
-          "name": "BARF de pollastre",
-          "description": "Pollastre, pastanaga i fulles verdes.",
-          "image": "https://elteudomini.cat/images/pollastre.png",
-          "offers": { "@type": "Offer", "price": "10.90", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
-        },
-        {
-          "@type": "Product",
-          "name": "BARF de xai",
-          "description": "Xai i carbassó fresc.",
-          "image": "https://elteudomini.cat/images/ternera-y-calabaza.png",
-          "offers": { "@type": "Offer", "price": "14.90", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
-        },
-        {
-          "@type": "Product",
-          "name": "BARF de peix",
-          "description": "Salmó, sardina, moniato i verdures fresques.",
-          "image": "https://elteudomini.cat/images/peix.png",
-          "offers": { "@type": "Offer", "price": "15.90", "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
-        }
-      ]
+      "@type": "Product",
+      "name": "BARF de vedella",
+      "description": "Vedella, vísceres i verdures fresques.",
+      "image": "https://nexi802-ctrl.github.io/Pj1_Projecte_Nerea-Ximenez/images/ternera.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "12.90",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "BARF de pollastre",
+      "description": "Pollastre, pastanaga i fulles verdes.",
+      "image": "https://nexi802-ctrl.github.io/Pj1_Projecte_Nerea-Ximenez/images/pollastre.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "10.90",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "BARF de vedella i carbassa",
+      "description": "Vedella i carbassa fresques.",
+      "image": "https://nexi802-ctrl.github.io/Pj1_Projecte_Nerea-Ximenez/images/ternera-y-calabaza.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "14.90",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "BARF de peix",
+      "description": "Salmó, sardina, moniato i verdures fresques.",
+      "image": "https://nexi802-ctrl.github.io/Pj1_Projecte_Nerea-Ximenez/images/peix.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "15.90",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
     }
-    </script>
+  ]
+}
+</script>
 </body>
 </html>

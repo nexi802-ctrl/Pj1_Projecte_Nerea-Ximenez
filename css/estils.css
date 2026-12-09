@@ -26,6 +26,7 @@ img {
     border: 2px solid #4a5e23;
     border-radius: 30px;
     text-decoration: none;
+    cursor: pointer;
 }
 
 .boton:hover {
@@ -82,10 +83,20 @@ img {
     border-radius: 30px;
 }
 
-.capçalera nav a:hover,
-.capçalera nav a.actiu {
+.capçalera nav a:hover {
     background: #4a5e23;
     color: white;
+}
+
+/* ===== ACCESSIBILITAT ===== */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #d98c5f;
+    outline-offset: 3px;
 }
 
 
@@ -136,7 +147,6 @@ img {
 .avantatges,
 .sobre,
 .beneficis,
-.galeria,
 .productes,
 .testimoni-inici,
 .cta-final {
@@ -146,13 +156,11 @@ img {
 }
 
 .beneficis,
-.galeria,
 .productes {
     text-align: center;
 }
 
 .beneficis h2,
-.galeria h2,
 .productes h2 {
     font-size: 2.2rem;
     margin-bottom: 2rem;
@@ -563,8 +571,10 @@ img {
 
 .fitxa-peu {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
+    gap: 0.8rem;
     margin-top: auto;
 }
 
@@ -654,5 +664,17 @@ img {
     .titol-pagina {
         font-size: 2.2rem;
     }
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
